@@ -1,0 +1,5 @@
+part_1_matrices/
+data/
+__pycache__/
+.venv/
+*.pth
